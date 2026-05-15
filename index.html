@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Agência de IA e Automação — chatbots WhatsApp, automação de processos, conteúdo com IA e análise de dados para pequenos negócios." />
+  <title>Nexa IA — Agência de Inteligência Artificial e Automação</title>
+
+  <!-- Bootstrap 5 (low-code: framework de componentes prontos) -->
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+  />
+  <!-- Bootstrap Icons -->
+  <link
+    rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+  />
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <!-- CSS customizado -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER + NAV (sticky, com âncoras) -->
+  <header class="site-header sticky-top">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegação principal">
+      <div class="container">
+        <a class="navbar-brand fw-bold" href="#inicio">
+          <i class="bi bi-stars me-2" aria-hidden="true"></i>Nexa IA
+        </a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#mainNav"
+          aria-controls="mainNav"
+          aria-expanded="false"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto gap-lg-3">
+            <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+            <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+            <li class="nav-item">
+              <a class="nav-link btn btn-primary text-white px-3" href="#contato">Fale conosco</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-lg-7 hero-content">
+            <span class="badge-pill mb-3">Agência de IA &amp; Automação</span>
+            <h1 class="display-5 fw-bold mb-3">
+              Coloque a inteligência artificial trabalhando pelo seu negócio.
+            </h1>
+            <p class="lead mb-4">
+              Chatbots no WhatsApp, automações que rodam sozinhas, conteúdo gerado por IA
+              e análise de dados — soluções práticas para pequenas empresas crescerem
+              sem aumentar a equipe.
+            </p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#contato" class="btn btn-primary btn-lg">
+                Fale conosco
+                <i class="bi bi-arrow-right ms-2" aria-hidden="true"></i>
+              </a>
+              <a href="#servicos" class="btn btn-outline-primary btn-lg">Ver serviços</a>
+            </div>
+          </div>
+          <div class="col-12 col-lg-5">
+            <div class="hero-card">
+              <div class="hero-card-row">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+                <span>Atendimento 24/7</span>
+              </div>
+              <div class="hero-card-row">
+                <i class="bi bi-lightning-charge" aria-hidden="true"></i>
+                <span>Implantação em dias, não meses</span>
+              </div>
+              <div class="hero-card-row">
+                <i class="bi bi-graph-up-arrow" aria-hidden="true"></i>
+                <span>Resultados mensuráveis</span>
+              </div>
+              <div class="hero-card-row">
+                <i class="bi bi-shield-check" aria-hidden="true"></i>
+                <span>Segurança e LGPD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section id="servicos" class="section">
+      <div class="container">
+        <div class="section-head text-center mb-5">
+          <h2 class="fw-bold">Nossos serviços</h2>
+          <p class="text-muted">
+            Quatro frentes de IA pensadas para pequenos negócios que querem escala sem dor de cabeça.
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-whatsapp" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-semibold">Chatbot WhatsApp com IA</h3>
+              <p class="text-muted mb-0">
+                Atendimento automático 24/7 com linguagem natural, integrado ao seu CRM
+                e capaz de qualificar leads, agendar e responder dúvidas.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-semibold">Automação de processos</h3>
+              <p class="text-muted mb-0">
+                Conectamos suas ferramentas (planilhas, CRM, e-mail, ERP) e automatizamos
+                tarefas repetitivas que consomem horas da equipe.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-pencil-square" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-semibold">Geração de conteúdo</h3>
+              <p class="text-muted mb-0">
+                Posts, e-mails, descrições de produto e campanhas criadas com IA,
+                no tom da sua marca e em escala.
+              </p>
+            </article>
+          </div>
+
+          <div class="col-12 col-md-6 col-lg-3">
+            <article class="service-card h-100">
+              <div class="service-icon">
+                <i class="bi bi-bar-chart-line" aria-hidden="true"></i>
+              </div>
+              <h3 class="h5 fw-semibold">Análise de dados</h3>
+              <p class="text-muted mb-0">
+                Dashboards, relatórios e insights gerados automaticamente para você
+                decidir com base em números, não em achismo.
+              </p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section section-alt">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-12 col-lg-6">
+            <h2 class="fw-bold mb-3">Sobre a Nexa IA</h2>
+            <p class="text-muted">
+              A Nexa IA nasceu para tirar a inteligência artificial do hype e colocá-la
+              dentro da rotina dos pequenos negócios. Acreditamos que automação não é
+              luxo de grande empresa — é o que permite a uma clínica, um e-commerce ou
+              uma loja de bairro atender melhor, vender mais e crescer sem inflar custos.
+            </p>
+            <p class="text-muted mb-0">
+              Trabalhamos lado a lado com cada cliente: entendemos o processo, mapeamos
+              os gargalos e implementamos soluções de IA sob medida — com prazos curtos,
+              entregas mensuráveis e suporte contínuo.
+            </p>
+          </div>
+          <div class="col-12 col-lg-6">
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="stat-card">
+                  <strong>+30</strong>
+                  <span>Negócios atendidos</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <strong>24/7</strong>
+                  <span>Suporte ativo</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <strong>7 dias</strong>
+                  <span>Para a 1ª entrega</span>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <strong>100%</strong>
+                  <span>Foco em resultado</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-12 col-lg-9">
+            <div class="section-head text-center mb-4">
+              <h2 class="fw-bold">Vamos conversar</h2>
+              <p class="text-muted">
+                Conte rapidamente sobre o seu negócio. Respondemos em até 1 dia útil.
+              </p>
+            </div>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="row g-3">
+                <div class="col-12 col-md-6">
+                  <label for="nome" class="form-label">Nome completo *</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="nome"
+                    name="nome"
+                    required
+                    autocomplete="name"
+                  />
+                  <div class="invalid-feedback">Informe seu nome.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="email" class="form-label">E-mail *</label>
+                  <input
+                    type="email"
+                    class="form-control"
+                    id="email"
+                    name="email"
+                    required
+                    autocomplete="email"
+                  />
+                  <div class="invalid-feedback">Informe um e-mail válido.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="telefone" class="form-label">Telefone / WhatsApp *</label>
+                  <input
+                    type="tel"
+                    class="form-control"
+                    id="telefone"
+                    name="telefone"
+                    placeholder="(11) 99999-9999"
+                    required
+                    autocomplete="tel"
+                  />
+                  <div class="invalid-feedback">Informe seu telefone.</div>
+                </div>
+
+                <div class="col-12 col-md-6">
+                  <label for="cep" class="form-label">CEP</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="cep"
+                    name="cep"
+                    placeholder="00000-000"
+                    maxlength="9"
+                    autocomplete="postal-code"
+                    aria-describedby="cepHelp"
+                  />
+                  <div id="cepHelp" class="form-text">
+                    Endereço será preenchido automaticamente.
+                  </div>
+                </div>
+
+                <div class="col-12 col-md-8">
+                  <label for="rua" class="form-label">Rua</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="rua"
+                    name="rua"
+                    autocomplete="street-address"
+                  />
+                </div>
+
+                <div class="col-12 col-md-4">
+                  <label for="bairro" class="form-label">Bairro</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="bairro"
+                    name="bairro"
+                  />
+                </div>
+
+                <div class="col-12 col-md-8">
+                  <label for="cidade" class="form-label">Cidade</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="cidade"
+                    name="cidade"
+                    autocomplete="address-level2"
+                  />
+                </div>
+
+                <div class="col-12 col-md-4">
+                  <label for="uf" class="form-label">UF</label>
+                  <input
+                    type="text"
+                    class="form-control"
+                    id="uf"
+                    name="uf"
+                    maxlength="2"
+                    autocomplete="address-level1"
+                  />
+                </div>
+
+                <div class="col-12">
+                  <label for="mensagem" class="form-label">Mensagem *</label>
+                  <textarea
+                    class="form-control"
+                    id="mensagem"
+                    name="mensagem"
+                    rows="4"
+                    required
+                  ></textarea>
+                  <div class="invalid-feedback">Escreva uma mensagem.</div>
+                </div>
+
+                <div class="col-12 d-grid d-md-flex justify-content-md-end">
+                  <button type="submit" class="btn btn-primary btn-lg px-4">
+                    Enviar mensagem
+                    <i class="bi bi-send ms-2" aria-hidden="true"></i>
+                  </button>
+                </div>
+              </div>
+
+              <!-- Mensagem de sucesso (escondida por padrão) -->
+              <div
+                id="formSuccess"
+                class="alert alert-success mt-4 d-none"
+                role="status"
+                aria-live="polite"
+              >
+                <i class="bi bi-check-circle me-2" aria-hidden="true"></i>
+                Mensagem enviada com sucesso! Em breve entraremos em contato.
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-4">
+        <div class="col-12 col-md-5">
+          <h3 class="h5 fw-bold mb-2">
+            <i class="bi bi-stars me-2" aria-hidden="true"></i>Nexa IA
+          </h3>
+          <p class="text-muted mb-0">
+            Inteligência artificial e automação aplicadas ao crescimento de pequenos negócios.
+          </p>
+        </div>
+
+        <div class="col-6 col-md-3">
+          <h4 class="h6 fw-semibold mb-3">Navegação</h4>
+          <ul class="list-unstyled footer-links">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#servicos">Serviços</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </div>
+
+        <div class="col-6 col-md-4">
+          <h4 class="h6 fw-semibold mb-3">Redes</h4>
+          <div class="d-flex gap-3 social-links">
+            <a href="#" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            <a href="#" aria-label="YouTube"><i class="bi bi-youtube" aria-hidden="true"></i></a>
+            <a href="#" aria-label="X (Twitter)"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <p class="text-center text-muted small mb-0">
+        &copy; <span id="year"></span> Nexa IA. Todos os direitos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botão WhatsApp flutuante.
+       TROCAR o número 5511999999999 pelo número real (formato: 55 + DDD + número, sem espaços). -->
+  <a
+    href="https://wa.me/5511999999999?text=Ol%C3%A1!%20Vim%20do%20site%20da%20Nexa%20IA"
+    class="whatsapp-float"
+    target="_blank"
+    rel="noopener"
+    aria-label="Abrir conversa no WhatsApp"
+  >
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- Bootstrap JS bundle (collapse, etc) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
